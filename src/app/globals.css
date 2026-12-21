@@ -1,0 +1,386 @@
+@import "tailwindcss";
+
+:root {
+  /* Luxury Editorial Palette: Obsidian, Warm Alabaster & Burnished Champagne Gold */
+  --obsidian: #0e1116;
+  --obsidian-elevated: #151a22;
+  --obsidian-soft: #1f2632;
+  --forest: #172421;
+  --gold: #b8924a;
+  --gold-light: #d7b97c;
+  --gold-deep: #8f6e30;
+  --gold-pale: #efe7d6;
+  --alabaster: #f6f3ec;
+  --limestone: #ece6da;
+  --surface: #ffffff;
+  --ink: #14171d;
+  --muted: #5d626d;
+  --hairline: rgba(14, 17, 22, 0.12);
+  --hairline-dark: rgba(215, 185, 124, 0.22);
+  --success: #1f6248;
+
+  /* Semantic aliases so every route inherits the luxury palette automatically */
+  --navy: var(--obsidian);
+  --navy-deep: #090b0f;
+  --navy-soft: var(--obsidian-soft);
+  --ivory: var(--alabaster);
+  --border: #dcd5c7;
+}
+
+/* T1: Obsidian & Champagne Gold (Default Signature) */
+:root[data-theme="t1"] {
+  --obsidian: #0e1116;
+  --obsidian-elevated: #151a22;
+  --obsidian-soft: #1f2632;
+  --gold: #b8924a;
+  --gold-light: #d7b97c;
+  --gold-deep: #8f6e30;
+  --gold-pale: #efe7d6;
+  --alabaster: #f6f3ec;
+  --limestone: #ece6da;
+  --ink: #14171d;
+  --muted: #5d626d;
+  --border: #dcd5c7;
+}
+
+/* T2: Imperial Royal Navy & Antique Brass */
+:root[data-theme="t2"] {
+  --obsidian: #0f1c36;
+  --obsidian-elevated: #152647;
+  --obsidian-soft: #1f355e;
+  --gold: #c4953c;
+  --gold-light: #e2be72;
+  --gold-deep: #946d22;
+  --gold-pale: #f4ebd8;
+  --alabaster: #faf8f3;
+  --limestone: #efeae0;
+  --ink: #131c2e;
+  --muted: #58637a;
+  --border: #d9d5cc;
+}
+
+/* T3: Cathedral Forest Emerald & Warm Sandstone */
+:root[data-theme="t3"] {
+  --obsidian: #0e231d;
+  --obsidian-elevated: #143028;
+  --obsidian-soft: #1d4237;
+  --gold: #c49a45;
+  --gold-light: #e0be75;
+  --gold-deep: #8e6c27;
+  --gold-pale: #f1ead9;
+  --alabaster: #f5f2ea;
+  --limestone: #e9e4d6;
+  --ink: #13201c;
+  --muted: #566660;
+  --border: #d6d1c3;
+}
+
+/* T4: Regal Aubergine & Champagne Rose Gold */
+:root[data-theme="t4"] {
+  --obsidian: #211229;
+  --obsidian-elevated: #2c1938;
+  --obsidian-soft: #3d244d;
+  --gold: #c58975;
+  --gold-light: #e4b4a3;
+  --gold-deep: #945d4c;
+  --gold-pale: #f5e8e4;
+  --alabaster: #faf6f7;
+  --limestone: #efe7ea;
+  --ink: #1f1624;
+  --muted: #695c70;
+  --border: #dfd4d9;
+}
+
+/* T5: Espresso Umber & Burnished Amber Gold */
+:root[data-theme="t5"] {
+  --obsidian: #1c130e;
+  --obsidian-elevated: #271b14;
+  --obsidian-soft: #38271d;
+  --gold: #c47d36;
+  --gold-light: #e3a768;
+  --gold-deep: #91581f;
+  --gold-pale: #f4e6d7;
+  --alabaster: #f7f1e8;
+  --limestone: #ece2d4;
+  --ink: #211813;
+  --muted: #6e5e54;
+  --border: #ddd2c3;
+}
+
+/* T6: Venetian Burgundy & Warm Antique Gold */
+:root[data-theme="t6"] {
+  --obsidian: #2a0f17;
+  --obsidian-elevated: #381520;
+  --obsidian-soft: #4d1e2d;
+  --gold: #c99a49;
+  --gold-light: #e6c27e;
+  --gold-deep: #966e28;
+  --gold-pale: #f5ebd8;
+  --alabaster: #faf6f2;
+  --limestone: #efe7df;
+  --ink: #231418;
+  --muted: #6d585e;
+  --border: #dfd4ce;
+}
+
+/* T7: Aegean Slate Teal & Champagne Gold */
+:root[data-theme="t7"] {
+  --obsidian: #0e252d;
+  --obsidian-elevated: #14333d;
+  --obsidian-soft: #1d4654;
+  --gold: #c59b52;
+  --gold-light: #e3c183;
+  --gold-deep: #8f6c2e;
+  --gold-pale: #f2ead9;
+  --alabaster: #f3f6f6;
+  --limestone: #e6ecec;
+  --ink: #122026;
+  --muted: #53666d;
+  --border: #cfd9dc;
+}
+
+/* T8: Midnight Indigo & Brushed Platinum Silver */
+:root[data-theme="t8"] {
+  --obsidian: #12172e;
+  --obsidian-elevated: #1a2140;
+  --obsidian-soft: #263059;
+  --gold: #8c9bb5;
+  --gold-light: #c8d2e3;
+  --gold-deep: #5a6982;
+  --gold-pale: #e8ecf4;
+  --alabaster: #f5f6fa;
+  --limestone: #e8ebf3;
+  --ink: #141829;
+  --muted: #5b6278;
+  --border: #d5dae7;
+}
+
+/* T9: Tuscan Olive & Antique Bronze */
+:root[data-theme="t9"] {
+  --obsidian: #1e2216;
+  --obsidian-elevated: #292e1e;
+  --obsidian-soft: #39402b;
+  --gold: #b88b44;
+  --gold-light: #d9b576;
+  --gold-deep: #876329;
+  --gold-pale: #f0e8d6;
+  --alabaster: #f5f3ea;
+  --limestone: #e8e4d5;
+  --ink: #1d2017;
+  --muted: #616555;
+  --border: #d7d2c1;
+}
+
+/* T10: Gallery Noir & Crisp Porcelain */
+:root[data-theme="t10"] {
+  --obsidian: #18181b;
+  --obsidian-elevated: #242429;
+  --obsidian-soft: #33333b;
+  --gold: #9a7b4f;
+  --gold-light: #ccb189;
+  --gold-deep: #735935;
+  --gold-pale: #f1ebe2;
+  --alabaster: #fcfbf9;
+  --limestone: #f1efe9;
+  --ink: #111113;
+  --muted: #63636b;
+  --border: #e4e2dc;
+}
+
+@theme inline {
+  --color-obsidian: var(--obsidian);
+  --color-obsidian-elevated: var(--obsidian-elevated);
+  --color-obsidian-soft: var(--obsidian-soft);
+  --color-forest: var(--forest);
+  --color-alabaster: var(--alabaster);
+  --color-limestone: var(--limestone);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-gold-deep: var(--gold-deep);
+  --color-gold-pale: var(--gold-pale);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-border-subtle: var(--border);
+  --color-success: var(--success);
+
+  /* Mapped legacy tokens -> luxury obsidian & alabaster */
+  --color-navy: var(--obsidian);
+  --color-navy-deep: #090b0f;
+  --color-navy-soft: var(--obsidian-soft);
+  --color-ivory: var(--alabaster);
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
+
+  --shadow-editorial: 0 28px 64px -28px rgba(14, 17, 22, 0.24);
+  --shadow-card: 0 12px 32px -18px rgba(14, 17, 22, 0.12);
+  --shadow-book: -12px 22px 38px -10px rgba(9, 11, 15, 0.45), -3px 6px 12px -4px rgba(9, 11, 15, 0.28);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    background-color: var(--alabaster);
+  }
+
+  body {
+    background-color: var(--alabaster);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    line-height: 1.7;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.08;
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background-color: rgba(184, 146, 74, 0.25);
+    color: var(--obsidian);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle luxury grain texture for dark architectural bands */
+.luxury-grain {
+  background-image:
+    radial-gradient(circle at 78% 18%, rgba(215, 185, 124, 0.16), transparent 48%),
+    radial-gradient(circle at 12% 88%, rgba(184, 146, 74, 0.08), transparent 44%);
+}
+
+.editorial-grid-lines {
+  background-size: 72px 72px;
+  background-image:
+    linear-gradient(to right, rgba(215, 185, 124, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(215, 185, 124, 0.05) 1px, transparent 1px);
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-slide-right {
+  animation: slideInRight 0.34s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Smooth Ken Burns cinematography for interactive documentary reels */
+@keyframes kenBurnsIn {
+  from {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.12) translate3d(0, -1.5%, 0);
+  }
+}
+
+@keyframes kenBurnsOut {
+  from {
+    transform: scale(1.14) translate3d(0, -1%, 0);
+  }
+  to {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes kenBurnsLeft {
+  from {
+    transform: scale(1.1) translate3d(2%, 0, 0);
+  }
+  to {
+    transform: scale(1.1) translate3d(-2%, 0, 0);
+  }
+}
+
+@keyframes kenBurnsRight {
+  from {
+    transform: scale(1.1) translate3d(-2%, 0, 0);
+  }
+  to {
+    transform: scale(1.1) translate3d(2%, 0, 0);
+  }
+}
+
+.animate-ken-burns-in {
+  animation: kenBurnsIn 10s linear forwards;
+}
+
+.animate-ken-burns-out {
+  animation: kenBurnsOut 10s linear forwards;
+}
+
+.animate-ken-burns-left {
+  animation: kenBurnsLeft 10s linear forwards;
+}
+
+.animate-ken-burns-right {
+  animation: kenBurnsRight 10s linear forwards;
+}
+
+.gold-rule {
+  position: relative;
+}
+
+.gold-rule::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 1px;
+  margin-top: 1.1rem;
+  background: linear-gradient(90deg, var(--gold), transparent);
+}
+
+/* Refined editorial scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--alabaster);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(14, 17, 22, 0.22);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}
