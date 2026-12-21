@@ -5,57 +5,12 @@ import { useEffect, useRef } from "react";
 import { CartDrawer } from "@/components/CartDrawer";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
-import { THEME_STORAGE_KEY } from "@/components/ThemePreviewPage";
 import { ToastRegion } from "@/components/ToastRegion";
-
-const THEME_ROUTES = new Set([
-  "/t1",
-  "/t2",
-  "/t3",
-  "/t4",
-  "/t5",
-  "/t6",
-  "/t7",
-  "/t8",
-  "/t9",
-  "/t10",
-  "/t11",
-  "/t12",
-  "/t13",
-  "/t14",
-  "/t15",
-  "/t16",
-]);
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const lastTracked = useRef<string>("");
   const isAdmin = pathname.startsWith("/admin");
-
-  // Keep selected preview theme across subpages; visiting "/" resets to default T1
-  useEffect(() => {
-    if (THEME_ROUTES.has(pathname)) {
-      document.documentElement.setAttribute("data-theme", pathname.slice(1));
-      return;
-    }
-    if (pathname === "/") {
-      document.documentElement.removeAttribute("data-theme");
-      try {
-        window.sessionStorage.removeItem(THEME_STORAGE_KEY);
-      } catch {
-        // Ignore
-      }
-      return;
-    }
-    try {
-      const saved = window.sessionStorage.getItem(THEME_STORAGE_KEY);
-      if (saved) {
-        document.documentElement.setAttribute("data-theme", saved);
-      }
-    } catch {
-      // Ignore
-    }
-  }, [pathname]);
 
   // Lightweight first-party privacy-safe analytics beacon for public pages
   useEffect(() => {

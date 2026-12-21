@@ -31,13 +31,13 @@ export function BrandLogo({ variant = "light", compact = false }: BrandLogoProps
         >
           <defs>
             <linearGradient id="crestGold" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stopColor="#E6CC94" />
-              <stop offset="50%" stopColor="#B8924A" />
-              <stop offset="100%" stopColor="#8F6E30" />
+              <stop offset="0%" stopColor="#EBD08A" />
+              <stop offset="50%" stopColor="#C4953C" />
+              <stop offset="100%" stopColor="#946D22" />
             </linearGradient>
             <linearGradient id="crestBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stopColor="#161C26" />
-              <stop offset="100%" stopColor="#0B0E13" />
+              <stop offset="0%" stopColor="#172A4D" />
+              <stop offset="100%" stopColor="#0A1428" />
             </linearGradient>
           </defs>
 

@@ -1,286 +1,30 @@
 @import "tailwindcss";
 
 :root {
-  /* Luxury Editorial Palette: Obsidian, Warm Alabaster & Burnished Champagne Gold */
-  --obsidian: #0e1116;
-  --obsidian-elevated: #151a22;
-  --obsidian-soft: #1f2632;
-  --forest: #172421;
-  --gold: #b8924a;
-  --gold-light: #d7b97c;
-  --gold-deep: #8f6e30;
-  --gold-pale: #efe7d6;
-  --alabaster: #f6f3ec;
-  --limestone: #ece6da;
-  --surface: #ffffff;
-  --ink: #14171d;
-  --muted: #5d626d;
-  --hairline: rgba(14, 17, 22, 0.12);
-  --hairline-dark: rgba(215, 185, 124, 0.22);
-  --success: #1f6248;
-
-  /* Semantic aliases so every route inherits the luxury palette automatically */
-  --navy: var(--obsidian);
-  --navy-deep: #090b0f;
-  --navy-soft: var(--obsidian-soft);
-  --ivory: var(--alabaster);
-  --border: #dcd5c7;
-}
-
-/* T1: Obsidian & Champagne Gold (Default Signature) */
-:root[data-theme="t1"] {
-  --obsidian: #0e1116;
-  --obsidian-elevated: #151a22;
-  --obsidian-soft: #1f2632;
-  --gold: #b8924a;
-  --gold-light: #d7b97c;
-  --gold-deep: #8f6e30;
-  --gold-pale: #efe7d6;
-  --alabaster: #f6f3ec;
-  --limestone: #ece6da;
-  --ink: #14171d;
-  --muted: #5d626d;
-  --border: #dcd5c7;
-}
-
-/* T2: Imperial Royal Navy & Antique Brass */
-:root[data-theme="t2"] {
+  /* T2 Signature Palette: Imperial Royal Navy, Warm Ivory & Antique Brass */
   --obsidian: #0f1c36;
   --obsidian-elevated: #152647;
   --obsidian-soft: #1f355e;
+  --forest: #152647;
   --gold: #c4953c;
   --gold-light: #e2be72;
   --gold-deep: #946d22;
   --gold-pale: #f4ebd8;
   --alabaster: #faf8f3;
   --limestone: #efeae0;
+  --surface: #ffffff;
   --ink: #131c2e;
   --muted: #58637a;
+  --hairline: rgba(15, 28, 54, 0.12);
+  --hairline-dark: rgba(226, 190, 114, 0.24);
+  --success: #1f6248;
+
+  /* Semantic aliases */
+  --navy: var(--obsidian);
+  --navy-deep: #091224;
+  --navy-soft: var(--obsidian-soft);
+  --ivory: var(--alabaster);
   --border: #d9d5cc;
-}
-
-/* T3: Cathedral Forest Emerald & Warm Sandstone */
-:root[data-theme="t3"] {
-  --obsidian: #0e231d;
-  --obsidian-elevated: #143028;
-  --obsidian-soft: #1d4237;
-  --gold: #c49a45;
-  --gold-light: #e0be75;
-  --gold-deep: #8e6c27;
-  --gold-pale: #f1ead9;
-  --alabaster: #f5f2ea;
-  --limestone: #e9e4d6;
-  --ink: #13201c;
-  --muted: #566660;
-  --border: #d6d1c3;
-}
-
-/* T4: Regal Aubergine & Champagne Rose Gold */
-:root[data-theme="t4"] {
-  --obsidian: #211229;
-  --obsidian-elevated: #2c1938;
-  --obsidian-soft: #3d244d;
-  --gold: #c58975;
-  --gold-light: #e4b4a3;
-  --gold-deep: #945d4c;
-  --gold-pale: #f5e8e4;
-  --alabaster: #faf6f7;
-  --limestone: #efe7ea;
-  --ink: #1f1624;
-  --muted: #695c70;
-  --border: #dfd4d9;
-}
-
-/* T5: Espresso Umber & Burnished Amber Gold */
-:root[data-theme="t5"] {
-  --obsidian: #1c130e;
-  --obsidian-elevated: #271b14;
-  --obsidian-soft: #38271d;
-  --gold: #c47d36;
-  --gold-light: #e3a768;
-  --gold-deep: #91581f;
-  --gold-pale: #f4e6d7;
-  --alabaster: #f7f1e8;
-  --limestone: #ece2d4;
-  --ink: #211813;
-  --muted: #6e5e54;
-  --border: #ddd2c3;
-}
-
-/* T6: Venetian Burgundy & Warm Antique Gold */
-:root[data-theme="t6"] {
-  --obsidian: #2a0f17;
-  --obsidian-elevated: #381520;
-  --obsidian-soft: #4d1e2d;
-  --gold: #c99a49;
-  --gold-light: #e6c27e;
-  --gold-deep: #966e28;
-  --gold-pale: #f5ebd8;
-  --alabaster: #faf6f2;
-  --limestone: #efe7df;
-  --ink: #231418;
-  --muted: #6d585e;
-  --border: #dfd4ce;
-}
-
-/* T7: Aegean Slate Teal & Champagne Gold */
-:root[data-theme="t7"] {
-  --obsidian: #0e252d;
-  --obsidian-elevated: #14333d;
-  --obsidian-soft: #1d4654;
-  --gold: #c59b52;
-  --gold-light: #e3c183;
-  --gold-deep: #8f6c2e;
-  --gold-pale: #f2ead9;
-  --alabaster: #f3f6f6;
-  --limestone: #e6ecec;
-  --ink: #122026;
-  --muted: #53666d;
-  --border: #cfd9dc;
-}
-
-/* T8: Midnight Indigo & Brushed Platinum Silver */
-:root[data-theme="t8"] {
-  --obsidian: #12172e;
-  --obsidian-elevated: #1a2140;
-  --obsidian-soft: #263059;
-  --gold: #8c9bb5;
-  --gold-light: #c8d2e3;
-  --gold-deep: #5a6982;
-  --gold-pale: #e8ecf4;
-  --alabaster: #f5f6fa;
-  --limestone: #e8ebf3;
-  --ink: #141829;
-  --muted: #5b6278;
-  --border: #d5dae7;
-}
-
-/* T9: Tuscan Olive & Antique Bronze */
-:root[data-theme="t9"] {
-  --obsidian: #1e2216;
-  --obsidian-elevated: #292e1e;
-  --obsidian-soft: #39402b;
-  --gold: #b88b44;
-  --gold-light: #d9b576;
-  --gold-deep: #876329;
-  --gold-pale: #f0e8d6;
-  --alabaster: #f5f3ea;
-  --limestone: #e8e4d5;
-  --ink: #1d2017;
-  --muted: #616555;
-  --border: #d7d2c1;
-}
-
-/* T10: Gallery Noir & Crisp Porcelain */
-:root[data-theme="t10"] {
-  --obsidian: #18181b;
-  --obsidian-elevated: #242429;
-  --obsidian-soft: #33333b;
-  --gold: #9a7b4f;
-  --gold-light: #ccb189;
-  --gold-deep: #735935;
-  --gold-pale: #f1ebe2;
-  --alabaster: #fcfbf9;
-  --limestone: #f1efe9;
-  --ink: #111113;
-  --muted: #63636b;
-  --border: #e4e2dc;
-}
-
-/* T11: Oxford Sapphire & Honey Gold */
-:root[data-theme="t11"] {
-  --obsidian: #0c2340;
-  --obsidian-elevated: #123057;
-  --obsidian-soft: #1b4273;
-  --gold: #d4a24c;
-  --gold-light: #ebc883;
-  --gold-deep: #9c7228;
-  --gold-pale: #f6edd9;
-  --alabaster: #f7f9fc;
-  --limestone: #eaeff6;
-  --ink: #102033;
-  --muted: #56677d;
-  --border: #d5dfeb;
-}
-
-/* T12: Cotswold Sage & Antique Brass */
-:root[data-theme="t12"] {
-  --obsidian: #1e2b24;
-  --obsidian-elevated: #27382f;
-  --obsidian-soft: #344a3f;
-  --gold: #b9914f;
-  --gold-light: #d9b87d;
-  --gold-deep: #876630;
-  --gold-pale: #f1eadb;
-  --alabaster: #f6f7f2;
-  --limestone: #e9ece2;
-  --ink: #1a241e;
-  --muted: #5e6b63;
-  --border: #d7ddd0;
-}
-
-/* T13: Westminster Terracotta & Warm Slate */
-:root[data-theme="t13"] {
-  --obsidian: #1f1b1a;
-  --obsidian-elevated: #2c2624;
-  --obsidian-soft: #3d3532;
-  --gold: #b96240;
-  --gold-light: #df9170;
-  --gold-deep: #8d4529;
-  --gold-pale: #f6e7df;
-  --alabaster: #fbf7f3;
-  --limestone: #f1e8e0;
-  --ink: #221c1a;
-  --muted: #6e625d;
-  --border: #e3d8cf;
-}
-
-/* T14: Byzantine Amethyst & Warm Gold */
-:root[data-theme="t14"] {
-  --obsidian: #1b1633;
-  --obsidian-elevated: #241e45;
-  --obsidian-soft: #332b5e;
-  --gold: #cfa048;
-  --gold-light: #e8c47a;
-  --gold-deep: #997126;
-  --gold-pale: #f5edd9;
-  --alabaster: #f8f7fc;
-  --limestone: #eceaf5;
-  --ink: #19152b;
-  --muted: #605b78;
-  --border: #dcd8ea;
-}
-
-/* T15: Nordic Slate & Burnished Copper */
-:root[data-theme="t15"] {
-  --obsidian: #1b222c;
-  --obsidian-elevated: #242e3b;
-  --obsidian-soft: #323f50;
-  --gold: #bd7854;
-  --gold-light: #dfa484;
-  --gold-deep: #8f5335;
-  --gold-pale: #f3e6de;
-  --alabaster: #f5f7f9;
-  --limestone: #e8edf2;
-  --ink: #192029;
-  --muted: #5c6775;
-  --border: #d5dde6;
-}
-
-/* T16: Kensington Bronze & Silk Cream */
-:root[data-theme="t16"] {
-  --obsidian: #26201a;
-  --obsidian-elevated: #332b23;
-  --obsidian-soft: #453a30;
-  --gold: #c6a56b;
-  --gold-light: #e2c898;
-  --gold-deep: #8f7240;
-  --gold-pale: #f3ecdd;
-  --alabaster: #fbf9f4;
-  --limestone: #f0ebe0;
-  --ink: #221d18;
-  --muted: #6d6459;
-  --border: #e0d8c9;
 }
 
 @theme inline {
@@ -300,9 +44,8 @@
   --color-border-subtle: var(--border);
   --color-success: var(--success);
 
-  /* Mapped legacy tokens -> luxury obsidian & alabaster */
   --color-navy: var(--obsidian);
-  --color-navy-deep: #090b0f;
+  --color-navy-deep: #091224;
   --color-navy-soft: var(--obsidian-soft);
   --color-ivory: var(--alabaster);
 
@@ -310,9 +53,9 @@
   --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
   --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
 
-  --shadow-editorial: 0 28px 64px -28px rgba(14, 17, 22, 0.24);
-  --shadow-card: 0 12px 32px -18px rgba(14, 17, 22, 0.12);
-  --shadow-book: -12px 22px 38px -10px rgba(9, 11, 15, 0.45), -3px 6px 12px -4px rgba(9, 11, 15, 0.28);
+  --shadow-editorial: 0 28px 64px -28px rgba(15, 28, 54, 0.24);
+  --shadow-card: 0 12px 32px -18px rgba(15, 28, 54, 0.12);
+  --shadow-book: -12px 22px 38px -10px rgba(9, 18, 36, 0.45), -3px 6px 12px -4px rgba(9, 18, 36, 0.28);
 }
 
 @layer base {
@@ -345,7 +88,7 @@
   }
 
   ::selection {
-    background-color: rgba(184, 146, 74, 0.25);
+    background-color: rgba(196, 149, 60, 0.25);
     color: var(--obsidian);
   }
 
@@ -355,18 +98,18 @@
   }
 }
 
-/* Subtle luxury grain texture for dark architectural bands */
+/* Subtle architectural atmospheric glow for deep royal navy bands */
 .luxury-grain {
   background-image:
-    radial-gradient(circle at 78% 18%, rgba(215, 185, 124, 0.16), transparent 48%),
-    radial-gradient(circle at 12% 88%, rgba(184, 146, 74, 0.08), transparent 44%);
+    radial-gradient(circle at 78% 18%, rgba(226, 190, 114, 0.16), transparent 48%),
+    radial-gradient(circle at 12% 88%, rgba(196, 149, 60, 0.09), transparent 44%);
 }
 
 .editorial-grid-lines {
   background-size: 72px 72px;
   background-image:
-    linear-gradient(to right, rgba(215, 185, 124, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(215, 185, 124, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgba(226, 190, 114, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(226, 190, 114, 0.055) 1px, transparent 1px);
 }
 
 @keyframes fadeSlideUp {
@@ -474,7 +217,7 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(14, 17, 22, 0.22);
+  background: rgba(15, 28, 54, 0.24);
 }
 
 ::-webkit-scrollbar-thumb:hover {
