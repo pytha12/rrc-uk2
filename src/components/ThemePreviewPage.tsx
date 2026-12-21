@@ -44,7 +44,7 @@ export function ThemePreviewPage({ themeId }: { themeId: ThemeId }) {
               <div>
                 <p className="flex items-center gap-1.5 text-[9px] font-semibold tracking-[0.24em] text-gold-light uppercase">
                   <Palette className="size-3" />
-                  <span>Theme Teaser · {activePreset.code} of 10</span>
+                  <span>Theme Teaser · {activePreset.code} of 16</span>
                 </p>
                 <p className="mt-1 font-serif text-xl font-normal text-white">
                   {activePreset.name}
@@ -63,8 +63,8 @@ export function ThemePreviewPage({ themeId }: { themeId: ThemeId }) {
               </button>
             </div>
 
-            {/* 10 Theme Buttons (5x2) with Live Color Swatches */}
-            <div className="mt-4 grid grid-cols-5 gap-1.5">
+            {/* 16 Theme Buttons (4x4) with Live Color Swatches */}
+            <div className="mt-4 grid grid-cols-4 gap-1.5">
               {themePresets.map((preset) => {
                 const isCurrent = preset.id === themeId;
                 return (

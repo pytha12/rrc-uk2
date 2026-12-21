@@ -187,6 +187,102 @@
   --border: #e4e2dc;
 }
 
+/* T11: Oxford Sapphire & Honey Gold */
+:root[data-theme="t11"] {
+  --obsidian: #0c2340;
+  --obsidian-elevated: #123057;
+  --obsidian-soft: #1b4273;
+  --gold: #d4a24c;
+  --gold-light: #ebc883;
+  --gold-deep: #9c7228;
+  --gold-pale: #f6edd9;
+  --alabaster: #f7f9fc;
+  --limestone: #eaeff6;
+  --ink: #102033;
+  --muted: #56677d;
+  --border: #d5dfeb;
+}
+
+/* T12: Cotswold Sage & Antique Brass */
+:root[data-theme="t12"] {
+  --obsidian: #1e2b24;
+  --obsidian-elevated: #27382f;
+  --obsidian-soft: #344a3f;
+  --gold: #b9914f;
+  --gold-light: #d9b87d;
+  --gold-deep: #876630;
+  --gold-pale: #f1eadb;
+  --alabaster: #f6f7f2;
+  --limestone: #e9ece2;
+  --ink: #1a241e;
+  --muted: #5e6b63;
+  --border: #d7ddd0;
+}
+
+/* T13: Westminster Terracotta & Warm Slate */
+:root[data-theme="t13"] {
+  --obsidian: #1f1b1a;
+  --obsidian-elevated: #2c2624;
+  --obsidian-soft: #3d3532;
+  --gold: #b96240;
+  --gold-light: #df9170;
+  --gold-deep: #8d4529;
+  --gold-pale: #f6e7df;
+  --alabaster: #fbf7f3;
+  --limestone: #f1e8e0;
+  --ink: #221c1a;
+  --muted: #6e625d;
+  --border: #e3d8cf;
+}
+
+/* T14: Byzantine Amethyst & Warm Gold */
+:root[data-theme="t14"] {
+  --obsidian: #1b1633;
+  --obsidian-elevated: #241e45;
+  --obsidian-soft: #332b5e;
+  --gold: #cfa048;
+  --gold-light: #e8c47a;
+  --gold-deep: #997126;
+  --gold-pale: #f5edd9;
+  --alabaster: #f8f7fc;
+  --limestone: #eceaf5;
+  --ink: #19152b;
+  --muted: #605b78;
+  --border: #dcd8ea;
+}
+
+/* T15: Nordic Slate & Burnished Copper */
+:root[data-theme="t15"] {
+  --obsidian: #1b222c;
+  --obsidian-elevated: #242e3b;
+  --obsidian-soft: #323f50;
+  --gold: #bd7854;
+  --gold-light: #dfa484;
+  --gold-deep: #8f5335;
+  --gold-pale: #f3e6de;
+  --alabaster: #f5f7f9;
+  --limestone: #e8edf2;
+  --ink: #192029;
+  --muted: #5c6775;
+  --border: #d5dde6;
+}
+
+/* T16: Kensington Bronze & Silk Cream */
+:root[data-theme="t16"] {
+  --obsidian: #26201a;
+  --obsidian-elevated: #332b23;
+  --obsidian-soft: #453a30;
+  --gold: #c6a56b;
+  --gold-light: #e2c898;
+  --gold-deep: #8f7240;
+  --gold-pale: #f3ecdd;
+  --alabaster: #fbf9f4;
+  --limestone: #f0ebe0;
+  --ink: #221d18;
+  --muted: #6d6459;
+  --border: #e0d8c9;
+}
+
 @theme inline {
   --color-obsidian: var(--obsidian);
   --color-obsidian-elevated: var(--obsidian-elevated);

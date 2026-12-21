@@ -1,4 +1,20 @@
-export type ThemeId = "t1" | "t2" | "t3" | "t4" | "t5" | "t6" | "t7" | "t8" | "t9" | "t10";
+export type ThemeId =
+  | "t1"
+  | "t2"
+  | "t3"
+  | "t4"
+  | "t5"
+  | "t6"
+  | "t7"
+  | "t8"
+  | "t9"
+  | "t10"
+  | "t11"
+  | "t12"
+  | "t13"
+  | "t14"
+  | "t15"
+  | "t16";
 
 export interface ThemePreset {
   id: ThemeId;
@@ -63,7 +79,7 @@ export const themePresets: ThemePreset[] = [
     code: "T8",
     name: "Midnight Indigo & Silver",
     vibe: "Contemporary institutional — sapphire midnight, porcelain & brushed platinum",
-    swatches: ["#12172E", "#9AA8BE", "#F5F6FA"],
+    swatches: ["#12172E", "#8C9BB5", "#F5F6FA"],
   },
   {
     id: "t9",
@@ -78,5 +94,47 @@ export const themePresets: ThemePreset[] = [
     name: "Gallery Noir & Porcelain",
     vibe: "Minimal Swiss gallery — crisp porcelain white, jet-noir ink & understated bronze",
     swatches: ["#18181B", "#9A7B4F", "#FCFBF9"],
+  },
+  {
+    id: "t11",
+    code: "T11",
+    name: "Oxford Sapphire & Honey",
+    vibe: "Noble British clarity — rich Oxford sapphire blue, cloud ivory & luminous honey gold",
+    swatches: ["#0C2340", "#D4A24C", "#F7F9FC"],
+  },
+  {
+    id: "t12",
+    code: "T12",
+    name: "Cotswold Sage & Brass",
+    vibe: "Calm pastoral renewal — deep heritage sage, soft botanical cream & antique brass",
+    swatches: ["#1E2B24", "#B9914F", "#F6F7F2"],
+  },
+  {
+    id: "t13",
+    code: "T13",
+    name: "Westminster Terracotta",
+    vibe: "Modern London lifestyle — warm charcoal slate, sunlit chalk & architectural terracotta",
+    swatches: ["#1F1B1A", "#B96240", "#FBF7F3"],
+  },
+  {
+    id: "t14",
+    code: "T14",
+    name: "Byzantine Amethyst & Gold",
+    vibe: "Uplifting spiritual majesty — deep royal violet-slate, mist alabaster & warm gold",
+    swatches: ["#1B1633", "#CFA048", "#F8F7FC"],
+  },
+  {
+    id: "t15",
+    code: "T15",
+    name: "Nordic Slate & Copper",
+    vibe: "Contemporary architectural studio — graphite blue-slate, cool linen & burnished copper",
+    swatches: ["#1B222C", "#BD7854", "#F5F7F9"],
+  },
+  {
+    id: "t16",
+    code: "T16",
+    name: "Kensington Bronze & Silk",
+    vibe: "Refined Mayfair elegance — deep bronze-taupe, silk cream & pale champagne gold",
+    swatches: ["#26201A", "#C6A56B", "#FBF9F4"],
   },
 ];

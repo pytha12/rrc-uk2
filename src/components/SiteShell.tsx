@@ -19,6 +19,12 @@ const THEME_ROUTES = new Set([
   "/t8",
   "/t9",
   "/t10",
+  "/t11",
+  "/t12",
+  "/t13",
+  "/t14",
+  "/t15",
+  "/t16",
 ]);
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
